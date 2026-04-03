@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - King Huarache</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu-style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🌶️ King Huarache</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <header class="menu-header">
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Explore our authentic Mexican cuisine</p>
+        </div>
+    </header>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar">
+        <div class="container">
+            <h2>🛒 Your Cart</h2>
+            <ul id="cart-items" class="cart-items"></ul>
+            <div class="cart-summary">
+                <span>Total:</span>
+                <strong id="cart-total">$0.00</strong>
+            </div>
+            <button id="clear-cart" class="clear-cart-btn">Clear Cart</button>
+            <button id="checkout-cart" class="checkout-btn">Checkout</button>
+            <div id="checkout-summary" class="checkout-summary hidden"></div>
+        </div>
+    </aside>
+
+    <!-- Category Filter -->
+    <div class="category-filter">
+        <div class="container">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="appetizers">Appetizers</button>
+            <button class="filter-btn" data-category="main-dishes">Main Dishes</button>
+            <button class="filter-btn" data-category="tacos-burritos">Tacos & Burritos</button>
+            <button class="filter-btn" data-category="sandwiches">Sandwiches</button>
+            <button class="filter-btn" data-category="salads">Salads</button>
+            <button class="filter-btn" data-category="soups">Soups</button>
+            <button class="filter-btn" data-category="sides">Sides</button>
+            <button class="filter-btn" data-category="beverages">Beverages</button>
+        </div>
+    </div>
+
+    <!-- Menu Content -->
+    <main class="menu-container">
+        <div class="container">
+            <!-- Appetizers Category Header -->
+            <h2 class="category-group-title" data-category="appetizers">Appetizers</h2>
+
+            <!-- Fresh Made Tortillas Category -->
+            <section class="menu-category" data-category="appetizers">
+                <h2>🌮 Quesadillas</h2>
+                <div class="quesadillas-info">
+                    <p><strong>Quesadillas:</strong> Flour tortillas filled with cheese and your choice of meat, served with sour cream and guacamole</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                      <img src="ham.jpeg" alt="Ham Quesadilla" class="item-photo">
+                        <div class="item-header">
+                            <h3>Ham</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Ham</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                      <img src="pork.jpeg" alt="Ham Quesadilla" class="item-photo">
+                        <div class="item-header">
+                            <h3>Carnitas</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Pulled pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                     <img src="ap.jpeg" alt="Ham Quesadilla" class="item-photo">
+                        <div class="item-header">
+                            <h3>Al-pastor</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Marinated pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                     <img src="ca.jpeg" alt="Ham Quesadilla" class="item-photo">
+                        <div class="item-header">
+                            <h3>Cabeza</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Head meat</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                     <img src="ch.jpeg" alt="Ham Quesadilla" class="item-photo">
+                        <div class="item-header">
+                            <h3>Chorizo</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Mexican sausage</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                     <img src="ti.jpeg" alt="Ham Quesadilla" class="item-photo">
+                        <div class="item-header">
+                            <h3>Tilapia</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Fish</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tamales Category -->
+<section class="menu-category" data-category="appetizers">
+    <h2>Authentic Homemade Tamales</h2>
+    <div class="tamales-info">
+        <p><strong>Tamales Made daily:</strong> 1/2 Dozen $12.00 | 1 Dozen $24.00</p>
+    </div>
+    <div class="items-grid">
+        
+<div class="menu-item">
+    <div class="menu-item-photo">
+        <img src="https://placeholder.jp/24/cc0000/ffffff/400x300.png?text=Red%20Pork%20Tamale" alt="Red Pork">
+    </div>
+    <div class="item-header">
+        <h3>Red Pork Tamel</h3>
+        <span class="price">$2.25</span>
+    </div>
+    <button class="add-btn">Add to Order</button>
+</div>
+
+<div class="menu-item">
+    <div class="menu-item-photo">
+        <img src="https://placeholder.jp/24/008800/ffffff/400x300.png?text=Green%20Chicken%20Tamale" alt="Green Chicken">
+    </div>
+    <div class="item-header">
+        <h3>Green Chicken Tamel</h3>
+        <span class="price">$2.25</span>
+    </div>
+    <button class="add-btn">Add to Order</button>
+</div>
+        <div class="menu-item">
+            <div class="menu-item-photo">
+                <img src="images/cheese-chili.jpg" alt="Cheese & Chili Tamale">
+            </div>
+            <div class="item-header">
+                <h3>Cheese & Chili Tamel</h3>
+                <span class="price">$2.25</span>
+            </div>
+            <p class="item-description">Cheese with roasted chiles</p>
+            <button class="add-btn">Add to Order</button>
+        </div>
+
+    </div>
+</section>            <!-- Salads Category Header -->
+            <h2 class="category-group-title" data-category="salads">Salads</h2>
+
+            <!-- Salads Delight Category -->
+            <section class="menu-category" data-category="salads">
+                <h2>🥗 Salads Delight</h2>
+                <div class="salads-info">
+                    <p><strong>Salads Delight Info:</strong> Comes with Rice and Beans, lettuce, cheese, pico de gallo, guacamole, sour cream, corn, and tortilla chips</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Grilled Chicken Salad</h3>
+                            <span class="price">$7.95</span>
+                        </div>
+                        <p class="item-description">Fresh greens with tender grilled chicken</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Carne Asada Salad</h3>
+                            <span class="price">$7.95</span>
+                        </div>
+                        <p class="item-description">Marinated grilled beef on fresh greens</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Grilled Chicken Taco Salad</h3>
+                            <span class="price">$8.95</span>
+                        </div>
+                        <p class="item-description">Crispy tortilla bowl with grilled chicken</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Carne Asada Taco Salad</h3>
+                            <span class="price">$8.95</span>
+                        </div>
+                        <p class="item-description">Crispy tortilla bowl with carne asada beef</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sandwiches Category Header -->
+            <h2 class="category-group-title" data-category="sandwiches">Sandwiches</h2>
+
+            <!-- Tortas Gigantes Category -->
+            <section class="menu-category" data-category="sandwiches">
+                <h2>🥖 Tortas Gigantes</h2>
+                <div class="tortas-info">
+                    <p><strong>Tortas Gigantes:</strong> Toasted buns, mayo, lettuce, tomatoes, avocado, onion, beans and cheese... served with home potatoes</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Asada</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Grilled marinated beef</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Pollo</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Chicken</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Jamon</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Ham</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Carnitas</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Pulled pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Al-pastor</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Marinated pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Cabaza</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Head meat</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Chorizo</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Mexican sausage</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Tilapia</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p class="item-description">Fish</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item" id="torta-cubana">
+                        <div class="item-header">
+                            <h3>Torta Cubana</h3>
+                            <span class="price">$10.00</span>
+                        </div>
+                        <p class="item-description">Nuestra Specialidad - Cuban sandwich</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Torta de Milaneza</h3>
+                            <span class="price">$10.00</span>
+                        </div>
+                        <p class="item-description">Nuestra Specialidad - Breaded meat</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Dishes Category Header -->
+            <h2 class="category-group-title" data-category="main-dishes">Main Dishes</h2>
+
+            <!-- Huarache Category -->
+            <section class="menu-category" data-category="main-dishes">
+                <h2>🥙 Huarache</h2>
+                <div class="huarache-info">
+                    <p><strong>Build Your Perfect Huarache Combo!</strong></p>
+                    <p><strong>1. Pick Your Beans:</strong> Pinto or Black</p>
+                    <p><strong>2. Pick Your Salsa:</strong> Green (Verde), Red (Rojo), or Guacamole Sauce (+$0.95)</p>
+                    <p><strong>3. Pick Your Meat:</strong> Carne Asada, Pollo, Carnitas, Cabeza, Buche, Lengua ($10.50 Solo), Al Pastor, Trampas ($10.50 Solo), Chorizo, Mole del Pollo, Salchicha, Milaneza, Vegan (No Cheese or Sour Cream), Jamón, Vegetarian, Cecina, Tilapia, Birria de Res, Puerco en Salsa Verde, Huevos al Gusto, Machaca, or Shrimp ($11.00 Solo)</p>
+                    <p><strong>4. Pick Your Side:</strong> Fried Corn, Grilled Veggies, Home Fries, or Sopa de Fideo</p>
+                    <p><strong>5. End Your Combo with:</strong> Agua Fresca or Can Soda</p>
+                </div>
+                <div class="huarache-builder">
+                    <h3>Customize Huarache</h3>
+                    <form id="huarache-form">
+                        <label>Beans
+                            <select id="huarache-beans">
+                                <option value="Pinto" data-price="0">Pinto</option>
+                                <option value="Black" data-price="0">Black</option>
+                            </select>
+                        </label>
+
+                        <label>Salsa
+                            <select id="huarache-salsa">
+                                <option value="Green" data-price="0">Green (Verde)</option>
+                                <option value="Red" data-price="0">Red (Rojo)</option>
+                                <option value="Guacamole" data-price="0.95">Guacamole Sauce (+$0.95)</option>
+                            </select>
+                        </label>
+
+                        <label>Meat
+                            <select id="huarache-meat">
+                                <option value="Carne Asada" data-price="0">Carne Asada</option>
+                                <option value="Pollo" data-price="0">Pollo</option>
+                                <option value="Carnitas" data-price="0">Carnitas</option>
+                                <option value="Cabeza" data-price="0">Cabeza</option>
+                                <option value="Buche" data-price="0">Buche</option>
+                                <option value="Lengua" data-price="0">Lengua</option>
+                                <option value="Al Pastor" data-price="0">Al Pastor</option>
+                                <option value="Shrimp" data-price="1.00">Shrimp (+$1.00)</option>
+                            </select>
+                        </label>
+
+                        <label>Side
+                            <select id="huarache-side">
+                                <option value="Fried Corn" data-price="0">Fried Corn</option>
+                                <option value="Grilled Veggies" data-price="0">Grilled Veggies</option>
+                                <option value="Home Fries" data-price="0">Home Fries</option>
+                                <option value="Sopa de Fideo" data-price="0">Sopa de Fideo</option>
+                            </select>
+                        </label>
+
+                        <fieldset class="huarache-extras">
+                            <legend>Extras</legend>
+                            <label><input type="checkbox" id="extra-cheese" value="Extra Cheese" data-price="1.00"> Extra Cheese (+$1.00)</label>
+                            <label><input type="checkbox" id="extra-sour-cream" value="Sour Cream" data-price="0.75"> Sour Cream (+$0.75)</label>
+                            <label><input type="checkbox" id="extra-guacamole" value="Guacamole" data-price="1.50"> Guacamole (+$1.50)</label>
+                        </fieldset>
+
+                        <button type="submit" class="add-btn">Add Huarache to Cart</button>
+                    </form>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item" id="huarache-combo">
+                        <div class="item-header">
+                            <h3>Huarache Combo</h3>
+                            <span class="price">$12.99</span>
+                        </div>
+                        <p class="item-description">Custom build your combo + tax</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Huarache A la Carte</h3>
+                            <span class="price">$9.99</span>
+                        </div>
+                        <p class="item-description">A la Carte option</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Platos Combinados Category -->
+            <section class="menu-category" data-category="main-dishes">
+                <h2>🍽️ Platos Combinados</h2>
+                <div class="platos-info">
+                    <p><strong>Platos Combinados Info:</strong> Comes with Rice and Beans and your choice of Flour or corn Tortillas ($1.50 Home made tortillas)</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Platos de Asada</h3>
+                            <span class="price">$11.00</span>
+                        </div>
+                        <p class="item-description">Grilled marinated beef plate</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Platos de Birria</h3>
+                            <span class="price">$11.00</span>
+                        </div>
+                        <p class="item-description">Slow cooked beef in rich sauce</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Platos de Puerco en Chili Verde</h3>
+                            <span class="price">$10.00</span>
+                        </div>
+                        <p class="item-description">Pork in green chile sauce</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Platos de Pescado a la Plancha</h3>
+                            <span class="price">$12.00</span>
+                        </div>
+                        <p class="item-description">Grilled fish plate</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Platos de Carnitas</h3>
+                            <span class="price">$10.00</span>
+                        </div>
+                        <p class="item-description">Tender pulled pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Platos de Mole</h3>
+                            <span class="price">$12.00</span>
+                        </div>
+                        <p class="item-description">Chicken in traditional mole sauce</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tacos & Burritos Category Header -->
+            <h2 class="category-group-title" data-category="tacos-burritos">Tacos & Burritos</h2>
+            <section class="menu-category" data-category="tacos-burritos">
+                <h2>🌯 Burritos</h2>
+                <div class="burritos-info">
+                    <p><strong>Burritos:</strong> Fresh flour tortillas filled with your choice of meat, rice, beans, cheese, and toppings</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Asada</h3>
+                            <span class="price">$8.95</span>
+                        </div>
+                        <p class="item-description">Grilled marinated beef</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Cabeza</h3>
+                            <span class="price">$8.95</span>
+                        </div>
+                        <p class="item-description">Head meat</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Carnitas</h3>
+                            <span class="price">$8.95</span>
+                        </div>
+                        <p class="item-description">Pulled pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Buche</h3>
+                            <span class="price">$8.95</span>
+                        </div>
+                        <p class="item-description">Pork stomach</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Al Pastor</h3>
+                            <span class="price">$8.95</span>
+                        </div>
+                        <p class="item-description">Marinated pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Camarones</h3>
+                            <span class="price">$10.00</span>
+                        </div>
+                        <p class="item-description">Shrimp</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Pescado</h3>
+                            <span class="price">$10.00</span>
+                        </div>
+                        <p class="item-description">Fish</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tacos Category -->
+            <section class="menu-category" data-category="tacos-burritos">
+                <h2>🌮 Tacos</h2>
+                <div class="tacos-info">
+                    <p><strong>Tacos:</strong> Mini Taco $1.30 | Regular Taco $2.25 (Pescado, Camarones, Lengua, Tripas: $3.50 each)</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Asada</h3>
+                            <span class="price">$1.30</span>
+                        </div>
+                        <p class="item-description">Mini Taco | Regular $2.25</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Carnitas</h3>
+                            <span class="price">$1.30</span>
+                        </div>
+                        <p class="item-description">Mini Taco | Regular $2.25</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Al-pastor</h3>
+                            <span class="price">$1.30</span>
+                        </div>
+                        <p class="item-description">Mini Taco | Regular $2.25</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Cabeza</h3>
+                            <span class="price">$1.30</span>
+                        </div>
+                        <p class="item-description">Mini Taco | Regular $2.25</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Buche</h3>
+                            <span class="price">$1.30</span>
+                        </div>
+                        <p class="item-description">Mini Taco | Regular $2.25</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Chorizo</h3>
+                            <span class="price">$1.30</span>
+                        </div>
+                        <p class="item-description">Mini Taco | Regular $2.25</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Birria</h3>
+                            <span class="price">$1.30</span>
+                        </div>
+                        <p class="item-description">Mini Taco | Regular $2.25</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Pescado</h3>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <p class="item-description">Fish</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Camarones</h3>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <p class="item-description">Shrimp</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Lengua</h3>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <p class="item-description">Tongue</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Tripas</h3>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <p class="item-description">Tripe</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Wet Burritos Category -->
+            <section class="menu-category" data-category="tacos-burritos">
+                <h2>🌯 Wet Burritos</h2>
+                <div class="wet-burritos-info">
+                    <p><strong>Wet Burritos:</strong> Pick your Sauce: Red or Green. Rice and beans, onions, cilantro, pico de gallo, sour cream, guacamole and lettuce...so delicious!</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item" id="birria-wet-burrito">
+                        <div class="item-header">
+                            <h3>Birria</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Slow cooked beef in rich sauce</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Puerco en Chili Verde</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Pork in green chile sauce</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Al-pastor</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Marinated pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Carnitas</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Pulled pork</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Buche</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Pork stomach</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Asada</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Grilled marinated beef</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Chorizo</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Mexican sausage</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Cabeza</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Head meat</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Pollo</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="item-description">Chicken</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Tripas</h3>
+                            <span class="price">$10.50</span>
+                        </div>
+                        <p class="item-description">Tripe</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Lengua</h3>
+                            <span class="price">$10.50</span>
+                        </div>
+                        <p class="item-description">Tongue</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fresh Detox Juices Category -->
+            <section class="menu-category" data-category="beverages">
+                <h2>🥤 Fresh Detox Juices</h2>
+                <div class="detox-juices-info">
+                    <p><strong>JUGOS/JUICES:</strong> 24 oz $8.95 | 32 oz $8.95</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>SUPER VERDE</h3>
+                            <span class="price">$6.95</span>
+                        </div>
+                        <p class="item-description">Para mejorar la digestion. Green apple, celery, parsley, mint</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>VAMPIRO JUGO</h3>
+                            <span class="price">$6.95</span>
+                        </div>
+                        <p class="item-description">Para mejorar la circulacion. Beet, apple, carrot, celery, orange, banana, strawberry</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>VUELVE A LA VIDA</h3>
+                            <span class="price">$6.95</span>
+                        </div>
+                        <p class="item-description">Para mantener limpio el organismo. Apple, strawberry, banana, papaya, orange</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>CANSANCIO</h3>
+                            <span class="price">$6.95</span>
+                        </div>
+                        <p class="item-description">Para mas energia. Carrot, beet, cucumber, and celery</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>KING JUGO - MAKE YOUR OWN BLEND</h3>
+                            <span class="price">$6.95</span>
+                        </div>
+                        <p class="item-description">Design your own juice</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tamales Category -->
+            <section class="menu-category" data-category="appetizers">
+                <h2>🌶️ Authentic Homemade Tamales</h2>
+                <div class="tamales-info">
+                    <p><strong>Tamales Made daily:</strong> 1/2 Dozen $12.00 | 1 Dozen $24.00</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Red Pork Tamel</h3>
+                            <span class="price">$2.25</span>
+                        </div>
+                        <p class="item-description">Traditional red chile pork tamale</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Green Chicken Tamel</h3>
+                            <span class="price">$2.25</span>
+                        </div>
+                        <p class="item-description">Chicken in green chile sauce</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Cheese & Chili Tamel</h3>
+                            <span class="price">$2.25</span>
+                        </div>
+                        <p class="item-description">Cheese with roasted chiles</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Delicious Sides Category -->
+            <section class="menu-category" data-category="sides">
+                <h2>🍟 Delicious Sides</h2>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Fried Corn</h3>
+                            <span class="price">$3.95</span>
+                        </div>
+                        <p class="item-description">Small (5 pcs) | Large $5.95 (10 pcs)</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>French Fries</h3>
+                            <span class="price">$2.95</span>
+                        </div>
+                        <p class="item-description">Crispy golden fries</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Rice (SM)</h3>
+                            <span class="price">$2.00</span>
+                        </div>
+                        <p class="item-description">Mexican rice</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Fideo Soup (SM)</h3>
+                            <span class="price">$2.00</span>
+                        </div>
+                        <p class="item-description">Small noodle soup</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Beans (SM)</h3>
+                            <span class="price">$2.00</span>
+                        </div>
+                        <p class="item-description">Refried beans</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Chips & Salsa</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Crispy chips with fresh salsa</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Chips & Guacamole</h3>
+                            <span class="price">$3.00</span>
+                        </div>
+                        <p class="item-description">Crispy chips with fresh guacamole</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Aguas Frescas Category -->
+            <section class="menu-category" data-category="beverages">
+                <h2>🥤 Aguas Frescas</h2>
+                <div class="aguas-info">
+                    <p><strong>Fresh Fruits are picked daily</strong> | Many more available depending on the seasons. Ask what was made!</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Piña (Pineapple)</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Banana</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Sandía (Watermelon)</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Durazno (Peach)</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Jamaica (Hibiscus)</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Mango</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item" id="horchata">
+                        <div class="item-header">
+                            <h3>Horchata</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Tamarindo</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Limón con Chica</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Pink Lemonade</h3>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <p class="item-description">Med $2.50 | LG $3.95</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Caliente Caldo Category -->
+            <section class="menu-category" data-category="soups">
+                <h2>🍲 Caliente Caldo</h2>
+                <div class="caldos-info">
+                    <p><strong>Caldos made Fresh every day:</strong> Comes with veggies, and your choice of flour or corn tortillas ($1.50 Home made tortillas)</p>
+                </div>
+                <div class="items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Menudo Pata</h3>
+                            <span class="price">$10.50</span>
+                        </div>
+                        <p class="item-description">con Pata $11.50</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Pozole</h3>
+                            <span class="price">$10.50</span>
+                        </div>
+                        <p class="item-description">Traditional hominy soup</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Chicken Fideo Albondigas</h3>
+                            <span class="price">$11.00</span>
+                        </div>
+                        <p class="item-description">Pasta soup with chicken meatballs</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Soup</h3>
+                            <span class="price">$7.95</span>
+                        </div>
+                        <p class="item-description">Large (LG)</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Caldo de Res/Beef</h3>
+                            <span class="price">$11.00</span>
+                        </div>
+                        <p class="item-description">Hearty beef broth with vegetables</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Fideo</h3>
+                            <span class="price">$2.00</span>
+                        </div>
+                        <p class="item-description">Small (SM)</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Caldo de Pescado/Fish</h3>
+                            <span class="price">$11.50</span>
+                        </div>
+                        <p class="item-description">Fresh fish broth</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Caldo de Pollo/Chicken</h3>
+                            <span class="price">$11.00</span>
+                        </div>
+                        <p class="item-description">Warm chicken broth</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Caldo de Camaron/Shrimp</h3>
+                            <span class="price">$11.50</span>
+                        </div>
+                        <p class="item-description">Shrimp broth</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Caldo Supreme (Fish & Shrimp)</h3>
+                            <span class="price">$12.00</span>
+                        </div>
+                        <p class="item-description">Combined seafood broth</p>
+                        <button class="add-btn">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 King Huarache Mexican Restaurant. Serving authentic flavors. ¡Qué provecho!</p>
+            <div class="social-links">
+                <a href="#" class="social-icon">Facebook</a>
+                <a href="#" class="social-icon">Instagram</a>
+                <a href="#" class="social-icon">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu-script.js"></script>
+</body>
+</html>

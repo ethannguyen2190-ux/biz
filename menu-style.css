@@ -1,0 +1,675 @@
+/* Menu Page Specific Styles */
+
+.menu-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #c62828 100%);
+    color: var(--white);
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.menu-header p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* Category Filter */
+.category-filter {
+    background-color: var(--bg-light);
+    padding: 2rem 0;
+    position: sticky;
+    top: 70px;
+    z-index: 50;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.category-filter .container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background-color: var(--white);
+    color: var(--text-dark);
+    border: 2px solid var(--primary-color);
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+/* Menu Container */
+.menu-container {
+    padding: 3rem 0;
+    background-color: var(--white);
+}
+
+/* Menu Category Sections */
+.menu-category {
+    margin-bottom: 4rem;
+}
+
+.menu-category h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+/* Items Grid */
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.menu-item {
+    background-color: var(--bg-light);
+    border-radius: 10px;
+    padding: 1.5rem;
+    border-left: 5px solid var(--primary-color);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-photo {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    background-color: #fff;
+}
+
+.item-photo img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    min-height: 180px;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    border-left-color: var(--secondary-color);
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+    gap: 1rem;
+}
+
+.item-header h3 {
+    font-size: 1.3rem;
+    color: var(--text-dark);
+    margin: 0;
+    flex: 1;
+    text-align: left;
+}
+
+.price {
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    font-size: 1.1rem;
+}
+
+.item-description {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+    line-height: 1.5;
+}
+
+.add-btn {
+    background-color: var(--accent-color);
+    color: var(--white);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    align-self: flex-start;
+}
+
+.add-btn:hover {
+    background-color: #2e7d32;
+    transform: translateX(3px);
+}
+
+.add-btn:active {
+    transform: scale(0.98);
+}
+
+/* Salads Info Section */
+.salads-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.salads-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Caldos Info Section */
+.caldos-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.caldos-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Platos Info Section */
+.platos-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.platos-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Tamales Info Section */
+.tamales-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.tamales-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Aguas Frescas Info Section */
+.aguas-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.aguas-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Huarache Info Section */
+.huarache-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.huarache-info p {
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    margin: 0.75rem 0;
+    line-height: 1.6;
+}
+
+/* Fresh Made Tortillas Info Section */
+.tortillas-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.tortillas-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Tortas Gigantes Info Section */
+.tortas-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.tortas-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Burritos Info Section */
+.burritos-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.burritos-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Cart Sidebar */
+.cart-sidebar {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin: 2rem auto;
+    padding: 1rem;
+    max-width: 1200px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.cart-sidebar .container {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.cart-sidebar h2 {
+    margin: 0 0 0.5rem;
+    color: var(--primary-color);
+}
+
+.cart-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 0.5rem 0;
+}
+
+.cart-item-name {
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    max-width: 60%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.cart-item-meta {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.remove-item {
+    background: transparent;
+    border: 0;
+    color: #db0f0f;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.cart-summary {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    padding-top: 0.5rem;
+    border-top: 1px solid #ddd;
+}
+
+.clear-cart-btn {
+    background-color: #e53935;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.65rem 1rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.clear-cart-btn:hover {
+    background-color: #c62828;
+}
+
+.checkout-btn {
+    background-color: #2e7d32;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 0.65rem 1rem;
+    margin-top: 0.25rem;
+    cursor: pointer;
+    font-weight: 700;
+    width: 100%;
+}
+
+.checkout-btn:hover {
+    background-color: #1b5e20;
+}
+
+.checkout-summary {
+    background-color: #e8f5e9;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+    color: #2e7d32;
+    font-size: 0.95rem;
+}
+
+.checkout-summary h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1rem;
+}
+
+.checkout-summary ul {
+    list-style: disc inside;
+    margin: 0.5rem 0;
+    padding-left: 1rem;
+}
+
+.checkout-summary p {
+    margin: 0.5rem 0 0;
+}
+
+.customize-btn {
+    background-color: #0288d1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem 0.8rem;
+    margin-top: 0.5rem;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.customize-btn:hover {
+    background-color: #0277bd;
+}
+
+.cart-item-meta .qty-control {
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+}
+
+.qty-control button {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.qty-control span {
+    min-width: 20px;
+    text-align: center;
+}
+
+.huarache-extras {
+    border: 1px solid #c5e1a5;
+    border-radius: 6px;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.huarache-extras legend {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.huarache-extras label {
+    display: block;
+    margin-bottom: 0.35rem;
+}
+
+/* Huarache builder box */
+.huarache-builder {
+    background-color: #f9fbe7;
+    border: 1px solid #d6e2b3;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.huarache-builder h3 {
+    margin-top: 0;
+}
+
+.huarache-builder label {
+    display: block;
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+}
+
+.huarache-builder select {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #c5e1a5;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+@media (min-width: 1000px) {
+    .menu-container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .category-filter .container {
+        justify-content: center;
+    }
+}
+
+
+.category-group-title {
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.45rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px dashed #ddd;
+    padding-bottom: 0.45rem;
+}
+
+/* Tacos Info Section */
+.tacos-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.tacos-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Wet Burritos Info Section */
+.wet-burritos-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.wet-burritos-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Fresh Detox Juices Info Section */
+.detox-juices-info {
+    background-color: #fff3e0;
+    border-left: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+}
+
+.detox-juices-info p {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Hidden categories */
+.menu-category.hidden,
+.category-group-title.hidden {
+    display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .menu-header h1 {
+        font-size: 2rem;
+    }
+
+    .menu-header p {
+        font-size: 1rem;
+    }
+
+    .category-filter .container {
+        gap: 0.5rem;
+    }
+
+    .filter-btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+
+    .items-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .menu-category h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .category-filter {
+        top: 60px;
+    }
+
+    .category-filter .container {
+        gap: 0.25rem;
+    }
+
+    .filter-btn {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+    }
+
+    .items-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .item-header {
+        flex-direction: column;
+    }
+
+    .price {
+        align-self: flex-start;
+    }
+
+    .menu-category h2 {
+        font-size: 1.3rem;
+    }
+
+}
+
+.menu-item-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This ensures the food looks good without stretching */
+    display: block;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
